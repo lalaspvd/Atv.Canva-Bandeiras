@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<style>
+</style>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bandeira da Suiça</title>
+</head>
+<body>
+    <h1>Bandeira da Suiça - Laís e Luana</h1>
+    <canvas id="quadro" width="600" height="300" ></canvas>
+    <script>
+        let canvas = document.getElementById('quadro');
+        let ctx = canvas.getContext('2d'); 
+
+        //retângulo vermelho 
+        ctx.beginPath();
+        ctx.strokeStyle = '#DA291C';
+        ctx.fillStyle = '#DA291C';
+        ctx.lineWidth = 3;
+        ctx.moveTo(50, 20);
+        ctx.lineTo(550, 20);
+        ctx.lineTo(550, 300);
+        ctx.lineTo(50, 300);
+        ctx.closePath();
+        ctx.stroke();
+        ctx.fill();
+
+        //retângulo branco horizontal
+        ctx.beginPath();
+        ctx.strokeStyle = 'white';
+        ctx.fillStyle = 'white';
+        ctx.lineWidth = 3;
+        ctx.moveTo(270, 60);
+        ctx.lineTo(350, 60);
+        ctx.lineTo(350, 250);
+        ctx.lineTo(270, 250);
+        ctx.closePath();
+        ctx.stroke();
+        ctx.fill();
+
+        //retângulo branco vertical
+        ctx.beginPath();
+        ctx.strokeStyle = 'wite';
+        ctx.fillStyle = 'wite';
+        ctx.lineWidth = 3;
+        ctx.moveTo(210, 120);
+        ctx.lineTo(410, 120);
+        ctx.lineTo(410, 190);
+        ctx.lineTo(210, 190);
+        ctx.closePath();
+        ctx.stroke();
+        ctx.fill();
+
+    </script>
+</body>
+</html>

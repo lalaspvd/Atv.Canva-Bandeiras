@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<style>
+</style>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bandeira da Alemanha</title>
+</head>
+<body>
+    <h1>Bandeira da Alemanha - Laís e Luana</h1>
+    <canvas id="quadro" width="600" height="300" ></canvas>
+    <script>
+        let canvas = document.getElementById('quadro');
+        let ctx = canvas.getContext('2d'); 
+
+        //retângulo preto
+        ctx.beginPath();
+        ctx.strokeStyle = '#000';
+        ctx.fillStyle = '#000';
+        ctx.lineWidth = 3;
+        ctx.moveTo(50, 20);
+        ctx.lineTo(550, 20);
+        ctx.lineTo(550, 120);
+        ctx.lineTo(50, 120);
+        ctx.closePath();
+        ctx.stroke();
+        ctx.fill();
+
+        //retângulo amarelo
+        ctx.beginPath();
+        ctx.strokeStyle = 'yellow';
+        ctx.fillStyle = 'yellow';
+        ctx.lineWidth = 3;
+        ctx.moveTo(50, 200);
+        ctx.lineTo(550, 200);
+        ctx.lineTo(550, 300);
+        ctx.lineTo(50, 300);
+        ctx.closePath();
+        ctx.stroke();
+        ctx.fill();
+
+        //retângulo vermelho
+        ctx.beginPath();
+        ctx.strokeStyle = 'red';
+        ctx.fillStyle = 'red';
+        ctx.lineWidth = 3;
+        ctx.moveTo(50, 120);
+        ctx.lineTo(550, 120);
+        ctx.lineTo(550, 200);
+        ctx.lineTo(550, 200);
+        ctx.lineTo(50, 200);
+        ctx.closePath();
+        ctx.stroke();
+        ctx.fill();
+
+    </script>
+</body>
+</html>
